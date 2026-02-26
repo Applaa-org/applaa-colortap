@@ -12,19 +12,20 @@ interface Color {
   hex: string;
 }
 
+// Bright, vibrant colors for better game experience
 const COLORS: Color[] = [
-  { name: 'Red', hex: '#EF4444' },
-  { name: 'Blue', hex: '#3B82F6' },
-  { name: 'Green', hex: '#22C55E' },
-  { name: 'Yellow', hex: '#EAB308' },
-  { name: 'Purple', hex: '#A855F7' },
-  { name: 'Orange', hex: '#F97316' },
-  { name: 'Pink', hex: '#EC4899' },
-  { name: 'Cyan', hex: '#06B6D4' },
-  { name: 'Lime', hex: '#84CC16' },
-  { name: 'Indigo', hex: '#6366F1' },
-  { name: 'Rose', hex: '#F43F5E' },
-  { name: 'Teal', hex: '#14B8A6' },
+  { name: 'Red', hex: '#FF3B30' },
+  { name: 'Blue', hex: '#007AFF' },
+  { name: 'Green', hex: '#34C759' },
+  { name: 'Yellow', hex: '#FFD60A' },
+  { name: 'Purple', hex: '#AF52DE' },
+  { name: 'Orange', hex: '#FF9500' },
+  { name: 'Pink', hex: '#FF2D55' },
+  { name: 'Cyan', hex: '#32ADE6' },
+  { name: 'Lime', hex: '#AEEE00' },
+  { name: 'Indigo', hex: '#5856D6' },
+  { name: 'Rose', hex: '#FF375F' },
+  { name: 'Teal', hex: '#5AC8FA' },
 ];
 
 export default function ColorGame() {

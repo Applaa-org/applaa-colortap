@@ -23,20 +23,25 @@ export default function ColorTile({
       onClick={onClick}
       disabled={disabled}
       className={cn(
-        "relative w-full aspect-square rounded-2xl shadow-lg transform transition-all duration-200",
-        "hover:scale-105 hover:shadow-xl active:scale-95",
+        "relative w-full aspect-square rounded-2xl shadow-xl transform transition-all duration-150",
+        "hover:scale-110 hover:shadow-2xl active:scale-95",
         "disabled:cursor-not-allowed disabled:opacity-50 disabled:hover:scale-100",
-        showFeedback && isCorrect && "ring-4 ring-green-400 ring-offset-2 scale-105",
-        showFeedback && !isCorrect && "ring-4 ring-red-400 ring-offset-2 scale-95 opacity-50"
+        "border-4 border-white/20",
+        showFeedback && isCorrect && "ring-4 ring-green-400 ring-offset-4 scale-110 shadow-2xl",
+        showFeedback && !isCorrect && "ring-4 ring-red-400 ring-offset-4 scale-90 opacity-40"
       )}
       style={{ backgroundColor: color }}
       aria-label={`Tap ${colorName}`}
     >
-      <div className="absolute inset-0 flex items-center justify-center">
-        <span className="text-white font-bold text-lg drop-shadow-lg opacity-0 hover:opacity-100 transition-opacity">
-          {colorName}
-        </span>
+      {/* Shine effect overlay */}
+      <div className="absolute inset-0 rounded-2xl overflow-hidden">
+        <div className="absolute top-0 left-0 right-0 h-1/2 bg-gradient-to-b from-white/30 to-transparent" />
       </div>
+      
+      {/* Pulse animation for game feel */}
+      {!disabled && !showFeedback && (
+        <div className="absolute inset-0 rounded-2xl animate-pulse bg-white/10" />
+      )}
     </button>
   );
 }
